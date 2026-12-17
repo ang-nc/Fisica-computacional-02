@@ -10,7 +10,7 @@ Se implementa en Fortran una librería de transformada discreta de Fourier (DFT)
 |---|---|
 | `T10B_Fourier_Gibbs_ESTUDIANTES_5.ipynb` | Notebook con las Actividades 1 a 4, las respuestas de la sección D y la celda de verificación (3 de 3 PASS). |
 | `modulo_fourier.f90` | Módulo Fortran `fourier` con `matriz_dft`, `dft` e `idft`. |
-| `informe_taller10b.tex` / `.pdf` | Informe de una página con la plantilla de la asignatura. |
+| `FISICA_COMPUTACIONAL__TALLER_10.pdf` | Informe de una página con la plantilla de la asignatura. |
 
 ## Requisitos
 
